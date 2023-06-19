@@ -4,11 +4,11 @@
 * ### A monitoring system uses AI and Multi-Object Tracking to overcome the limitations of safety management at childcare centers
 
 # Index
-### [1. Background & Motivation](https://github.com/sts07142/senior_project/wiki/_new#1-background--motivation-1)
-### [2. Overview](https://github.com/sts07142/senior_project/wiki/_new#2-overview-1)
-### [3. System](https://github.com/sts07142/senior_project/wiki/_new#3-system-1)
-### [4. Plan](https://github.com/sts07142/senior_project/wiki/_new#4-plan-1)
-### [5. Expectation](https://github.com/sts07142/senior_project/wiki/_new#5-expectation-1)
+### [1. Background & Motivation](https://github.com/sts07142/senior_project/wiki/GurdianWatch#1-background--motivation-1)
+### [2. Overview](https://github.com/sts07142/senior_project/wiki/GurdianWatch#2-overview-1)
+### [3. System](https://github.com/sts07142/senior_project/wiki/GurdianWatch#3-system-1)
+### [4. Plan](https://github.com/sts07142/senior_project/wiki/GurdianWatch#4-plan-1)
+### [5. Expectation](https://github.com/sts07142/senior_project/wiki/GurdianWatch#5-expectation-1)
 ***
 
 # 1. Background & Motivation
