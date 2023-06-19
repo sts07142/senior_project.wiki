@@ -5,19 +5,19 @@
 
 # Index
 ### [1. Background & Motivation](https://github.com/sts07142/senior_project/wiki/GurdianWatch#1-background--motivation-1)
-> [a.Background](https://github.com/sts07142/senior_project/wiki/GurdianWatch#a-background)<br>
-> [b.Motivation](https://github.com/sts07142/senior_project/wiki/GurdianWatch#b-motivation)
+> [a. Background](https://github.com/sts07142/senior_project/wiki/GurdianWatch#a-background)<br>
+> [b. Motivation](https://github.com/sts07142/senior_project/wiki/GurdianWatch#b-motivation)
 ### [2. Overview](https://github.com/sts07142/senior_project/wiki/GurdianWatch#2-overview-1)
 > [Mobile APP UI](https://github.com/sts07142/senior_project/wiki/GurdianWatch#2gurdianwatchs-mobile-app-ui)
->> [1.Main](https://github.com/sts07142/senior_project/wiki/GurdianWatch#1-main)<br>
->> [2.Child List](https://github.com/sts07142/senior_project/wiki/GurdianWatch#2child-list)<br>
->> [3.Register child](https://github.com/sts07142/senior_project/wiki/GurdianWatch#3register-child)<br>
->> [4.Notification](https://github.com/sts07142/senior_project/wiki/GurdianWatch#4-notification)<br>
->> [5.Heat Map](https://github.com/sts07142/senior_project/wiki/GurdianWatch#5heat-map)<br>
->> [6.Activity Analysis](https://github.com/sts07142/senior_project/wiki/GurdianWatch#6activity-analysis)
+>> [1. Main](https://github.com/sts07142/senior_project/wiki/GurdianWatch#1-main)<br>
+>> [2. Child List](https://github.com/sts07142/senior_project/wiki/GurdianWatch#2child-list)<br>
+>> [3. Register child](https://github.com/sts07142/senior_project/wiki/GurdianWatch#3register-child)<br>
+>> [4. Notification](https://github.com/sts07142/senior_project/wiki/GurdianWatch#4-notification)<br>
+>> [5. Heat Map](https://github.com/sts07142/senior_project/wiki/GurdianWatch#5heat-map)<br>
+>> [6. Activity Analysis](https://github.com/sts07142/senior_project/wiki/GurdianWatch#6activity-analysis)
 ### [3. System](https://github.com/sts07142/senior_project/wiki/GurdianWatch#3-system-1)
-> [* Development Components](https://github.com/sts07142/senior_project/wiki/GurdianWatch#development-components)<br>
-> [* Development Contents](https://github.com/sts07142/senior_project/wiki/GurdianWatch#development-contents)
+> [Development Components](https://github.com/sts07142/senior_project/wiki/GurdianWatch#development-components)<br>
+> [Development Contents](https://github.com/sts07142/senior_project/wiki/GurdianWatch#development-contents)
 ### [4. Plan](https://github.com/sts07142/senior_project/wiki/GurdianWatch#4-plan-1)
 ### [5. Expectation](https://github.com/sts07142/senior_project/wiki/GurdianWatch#5-expectation-1)
 ***
@@ -42,7 +42,7 @@
 Second, allowing teachers and parents to quickly understand and respond to their children's situations<br><br>
 And through this, information on individual characteristics, activity volume, situation, and status analyzed is provided to parents and managers.<br>
 This will allow students to receive education in a safer environment, and parents and teachers will be able to manage their children in a more efficient system.
-## 2.GurdianWatch's Mobile APP UI
+## [2.GurdianWatch's Mobile APP UI](https://github.com/sts07142/senior_project/wiki/GurdianWatch#Index)
 ### 1. Main
 ![image](https://github.com/sts07142/senior_project/assets/87844358/c7441cfe-b280-4207-88f4-66a69116e9b9)
 ### 2.Child List
@@ -63,7 +63,7 @@ This will allow students to receive education in a safer environment, and parent
 ### 2.These image information is analyzed by MOT technology on the server, and individuals are identified using object matching technology using Bluetooth tags, and information of each object is stored in the DB.
 ### 3.The analysis is sent as a notification to the client app via post-processing.
 
-* ## Development Components
+* ## [Development Components](https://github.com/sts07142/senior_project/wiki/GurdianWatch#Index)
 ### 1. Servers
 > * Video Analysis Server<br>
 > * DB Mapping Server<br>
@@ -82,7 +82,7 @@ This will allow students to receive education in a safer environment, and parent
 > * Receive Notification
 > * Confirm Situation
 
-* ## Development Contents
+* ## [Development Contents](https://github.com/sts07142/senior_project/wiki/GurdianWatch#Index)
 ### 1. Software
 > * YOLO
 >> * Multiple-Object Tracking
