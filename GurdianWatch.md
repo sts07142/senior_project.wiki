@@ -16,6 +16,8 @@
 >> [5.Heat Map](https://github.com/sts07142/senior_project/wiki/GurdianWatch#5heat-map)<br>
 >> [6.Activity Analysis](https://github.com/sts07142/senior_project/wiki/GurdianWatch#6activity-analysis)
 ### [3. System](https://github.com/sts07142/senior_project/wiki/GurdianWatch#3-system-1)
+> [* Development Components](https://github.com/sts07142/senior_project/wiki/GurdianWatch#development-components)<br>
+> [* Development Contents](https://github.com/sts07142/senior_project/wiki/GurdianWatch#development-contents)
 ### [4. Plan](https://github.com/sts07142/senior_project/wiki/GurdianWatch#4-plan-1)
 ### [5. Expectation](https://github.com/sts07142/senior_project/wiki/GurdianWatch#5-expectation-1)
 ***
