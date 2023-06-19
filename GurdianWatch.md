@@ -9,12 +9,12 @@
 > [b.Motivation](https://github.com/sts07142/senior_project/wiki/GurdianWatch#b-motivation)
 ### [2. Overview](https://github.com/sts07142/senior_project/wiki/GurdianWatch#2-overview-1)
 > Mobile APP UI
->> [1.Main](https://github.com/sts07142/senior_project/wiki/GurdianWatch#1-main)
->> [2.Child List](https://github.com/sts07142/senior_project/wiki/GurdianWatch#2child-list)
->> [3.Register child](https://github.com/sts07142/senior_project/wiki/GurdianWatch#3register-child)
->> [4.Notification](https://github.com/sts07142/senior_project/wiki/GurdianWatch#4-notification)
->> [5.Heat Map](https://github.com/sts07142/senior_project/wiki/GurdianWatch#5heat-map)
->> {6.Activity Analysis](https://github.com/sts07142/senior_project/wiki/GurdianWatch#6activity-analysis)
+>> [1.Main](https://github.com/sts07142/senior_project/wiki/GurdianWatch#1-main)<br>
+>> [2.Child List](https://github.com/sts07142/senior_project/wiki/GurdianWatch#2child-list)<br>
+>> [3.Register child](https://github.com/sts07142/senior_project/wiki/GurdianWatch#3register-child)<br>
+>> [4.Notification](https://github.com/sts07142/senior_project/wiki/GurdianWatch#4-notification)<br>
+>> [5.Heat Map](https://github.com/sts07142/senior_project/wiki/GurdianWatch#5heat-map)<br>
+>> [6.Activity Analysis](https://github.com/sts07142/senior_project/wiki/GurdianWatch#6activity-analysis)
 ### [3. System](https://github.com/sts07142/senior_project/wiki/GurdianWatch#3-system-1)
 ### [4. Plan](https://github.com/sts07142/senior_project/wiki/GurdianWatch#4-plan-1)
 ### [5. Expectation](https://github.com/sts07142/senior_project/wiki/GurdianWatch#5-expectation-1)
