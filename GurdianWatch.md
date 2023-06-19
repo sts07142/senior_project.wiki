@@ -11,7 +11,7 @@
 ### [5. Expectation](https://github.com/sts07142/senior_project/wiki/GurdianWatch#5-expectation-1)
 ***
 
-# 1. Background & Motivation
+# [1. Background & Motivation](https://github.com/sts07142/senior_project/wiki/GurdianWatch#1-background--motivation)
 ## a. Background
 * ### It is the recent increase in _**child abuse**_
 * ### _**Reliability**_ problems in daycare centers
@@ -23,7 +23,7 @@
 * ### In order to avoid legal responsibility for abuse, problems such as <br>_damage to CCTV storage devices_ or _refusal to submit_ them are occurring.
 > ### Need for a new monitoring system that improved the shortcomings of the existing system <br> CCTV-related problems and managing data using public servers that others could not touch.
 
-# 2. Overview
+# [2. Overview](https://github.com/sts07142/senior_project/wiki/GurdianWatch#2-overview)
 ## - Intelligent Childcare Center Safety Monitoring System
 ## 1.Detect / Trace child's location and behavior and inform your guardian of your child's situation in real-time
 * ## Children may not be able to properly convey their situation to their parents or guardians due to lack of communication skills
@@ -41,7 +41,7 @@ This will allow students to receive education in a safer environment, and parent
 ![image](https://github.com/sts07142/senior_project/assets/87844358/cf2486a0-ba1b-4de6-9607-c5097e11d9e8)
 ![image](https://github.com/sts07142/senior_project/assets/87844358/9a0cde53-6fa5-4360-ab5e-23a37073c1ad)
 
-# 3. System
+# [3. System](https://github.com/sts07142/senior_project/wiki/GurdianWatch#3-system)
 * ## Overall System Implementation Projections
 ![image](https://github.com/sts07142/senior_project/assets/87844358/d58eb6d3-e74f-493b-899f-7346f6d1d0da)
 ## 1.In this system, children's video information is transmitted to the server in real time through CCTV at the childcare center.
@@ -86,13 +86,13 @@ This will allow students to receive education in a safer environment, and parent
 > * Teachers in childcare center
 
 
-# 4. Plan
+# [4. Plan](https://github.com/sts07142/senior_project/wiki/GurdianWatch#4-plan)
 * ## Montly
 ![image](https://github.com/sts07142/senior_project/assets/87844358/f7153715-6c95-4517-a5b8-799b40a60b16)
 * ## Weekly
 ![image](https://github.com/sts07142/senior_project/assets/87844358/be79da46-a034-4736-8e07-aaeb3639f205)
 
-# 5. Expectation
+# [5. Expectation](https://github.com/sts07142/senior_project/wiki/GurdianWatch#5-expectation)
 ### 1. Political conflict
 > It seems that it can be solved by creating a consent form to use the Guardian Watch. We hope that only those who have approved this agreement will be able to make the system available to them, thereby compromising legal issues. In addition, since actual image information is masked and delivered through location tracking, it is expected that it will be able to cope with problems related to personal information.
 
