@@ -2,8 +2,8 @@
 ***
 # GurdianWatch
 * ### A monitoring system uses AI and Multi-Object Tracking to overcome the limitations of safety management at childcare centers
-* [[졸작1]최종발표C-1팀.pdf](https://github.com/sts07142/senior_project/files/11783818/1.C-1.pdf)<br>
-* [발표영상 Youtube_link](https://youtu.be/cxkx-hbuiXk)
+* [GurdianWatch.pdf](https://github.com/sts07142/senior_project/files/11783818/1.C-1.pdf)<br>
+* [Youtube](https://youtu.be/cxkx-hbuiXk)
 ***
 # Index
 ### [1. Background & Motivation](https://github.com/sts07142/senior_project/wiki/GurdianWatch#1-background--motivation-1)
