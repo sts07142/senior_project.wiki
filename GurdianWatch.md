@@ -11,7 +11,7 @@
 ### [5. Expectation](https://github.com/sts07142/senior_project/wiki/GurdianWatch#5-expectation-1)
 ***
 
-# [1. Background & Motivation](https://github.com/sts07142/senior_project/wiki/GurdianWatch#1-background--motivation)
+# [1. Background & Motivation](https://github.com/sts07142/senior_project/wiki/GurdianWatch#Index)
 ## a. Background
 * ### It is the recent increase in _**child abuse**_
 * ### _**Reliability**_ problems in daycare centers
