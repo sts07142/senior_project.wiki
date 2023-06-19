@@ -32,20 +32,24 @@ Second, allowing teachers and parents to quickly understand and respond to their
 And through this, information on individual characteristics, activity volume, situation, and status analyzed is provided to parents and managers.<br>
 This will allow students to receive education in a safer environment, and parents and teachers will be able to manage their children in a more efficient system.
 ## 2.GurdianWatch's Mobile APP UI
-### 1. Main______________________________2.Child List__________________________3.Register child
+### 1. Main
 ![image](https://github.com/sts07142/senior_project/assets/87844358/c7441cfe-b280-4207-88f4-66a69116e9b9)
+### 2.Child List
 ![image](https://github.com/sts07142/senior_project/assets/87844358/8dfba726-f533-4d1a-b492-e4692b9b8df4)
+### 3.Register child
 ![image](https://github.com/sts07142/senior_project/assets/87844358/98106cf8-e7f2-4d31-820b-934bfeda4010)
-### 4. Notification______________________5.Heat Map____________________________6.Activity Analysis
+### 4. Notification
 ![image](https://github.com/sts07142/senior_project/assets/87844358/47c33803-bc26-4b67-be5f-805660190720)
+### 5.Heat Map
 ![image](https://github.com/sts07142/senior_project/assets/87844358/cf2486a0-ba1b-4de6-9607-c5097e11d9e8)
+### 6.Activity Analysis
 ![image](https://github.com/sts07142/senior_project/assets/87844358/9a0cde53-6fa5-4360-ab5e-23a37073c1ad)
 
 # [3. System](https://github.com/sts07142/senior_project/wiki/GurdianWatch#Index)
 * ## Overall System Implementation Projections
 ![image](https://github.com/sts07142/senior_project/assets/87844358/d58eb6d3-e74f-493b-899f-7346f6d1d0da)
-## 1.In this system, children's video information is transmitted to the server in real time through CCTV at the childcare center.
-## 2.These image information is analyzed by MOT technology on the server, and individuals are identified using object matching technology using Bluetooth tags, and information of each object is stored in the DB.
+### 1.In this system, children's video information is transmitted to the server in real time through CCTV at the childcare center.
+### 2.These image information is analyzed by MOT technology on the server, and individuals are identified using object matching technology using Bluetooth tags, and information of each object is stored in the DB.
 ### 3.The analysis is sent as a notification to the client app via post-processing.
 
 * ## Development Components
