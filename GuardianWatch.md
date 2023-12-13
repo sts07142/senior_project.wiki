@@ -14,7 +14,7 @@
 > [a. Background](https://github.com/sts07142/senior_project/wiki/GuardianWatch#a-background)<br>
 > [b. Motivation](https://github.com/sts07142/senior_project/wiki/GuardianWatch#b-motivation)
 ### [2. Overview](https://github.com/sts07142/senior_project/wiki/GuardianWatch#2-overview-1)
-> [Mobile APP UI](https://github.com/sts07142/senior_project/wiki/GuardianWatch#2gurdianwatchs-mobile-app-ui)
+> [Mobile APP UI](https://github.com/sts07142/senior_project/wiki/GuardianWatch#2GuardianWatchs-mobile-app-ui)
 >> [1. Main](https://github.com/sts07142/senior_project/wiki/GuardianWatch#1-main)<br>
 >> [2. Child List](https://github.com/sts07142/senior_project/wiki/GuardianWatch#2child-list)<br>
 >> [3. Register child](https://github.com/sts07142/senior_project/wiki/GuardianWatch#3register-child)<br>
@@ -48,7 +48,7 @@
 Second, allowing teachers and parents to quickly understand and respond to their children's situations<br><br>
 And through this, information on individual characteristics, activity volume, situation, and status analyzed is provided to parents and managers.<br>
 This will allow students to receive education in a safer environment, and parents and teachers will be able to manage their children in a more efficient system.
-## [2.GurdianWatch's Mobile APP UI](https://github.com/sts07142/senior_project/wiki/GuardianWatch#Index)
+## [2.GuardianWatch's Mobile APP UI](https://github.com/sts07142/senior_project/wiki/GuardianWatch#Index)
 ### 1. Main
 ![image](https://github.com/sts07142/senior_project/assets/87844358/c7441cfe-b280-4207-88f4-66a69116e9b9)
 ### 2.Child List
