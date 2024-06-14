@@ -38,7 +38,7 @@
 </summary>
 
 ### [은상] [K-디지털 챌린지 : NET 챌린지 캠프 시즌10]
-![Alt text](assets/image-31.png)
+![Alt text](../assets/image-31.png)
 
 </details>
 
@@ -91,7 +91,7 @@
 
 <div align=center>
 
-![Alt text](assets/image-10.png)
+![Alt text](../assets/image-10.png)
 
 </div>
 
@@ -100,7 +100,7 @@
 
 <div align=center>
 
-![Alt text](assets/image-11.png)
+![Alt text](../assets/image-11.png)
 
 </div>
 
@@ -109,7 +109,7 @@
 
 <div align=center>
 
-![Alt text](assets/image-12.png)
+![Alt text](../assets/image-12.png)
 
 </div>
 
@@ -126,7 +126,7 @@
 
 <div align=center>
 
-![Alt text](assets/image-6.png)
+![Alt text](../assets/image-6.png)
 </div>
 
 <br>
@@ -143,7 +143,7 @@
 ### System Archiecture
 <div align=center>
 
-![Alt text](assets/image-7.png)
+![Alt text](../assets/image-7.png)
 
 </div>
 
@@ -151,38 +151,38 @@
 ### `Re-ID` problem in M.O.T
 <div align=center>
 
-![Alt text](assets/image-8.png)
+![Alt text](../assets/image-8.png)
 
 </div>
 
 ## - `Output`
 <div align=center>
 
-![Alt text](assets/image-9.png)
+![Alt text](../assets/image-9.png)
 
 <hr>
 
-![Alt text](assets/image-13.png)
+![Alt text](../assets/image-13.png)
 
 <hr>
 
-![Alt text](assets/image-14.png)
+![Alt text](../assets/image-14.png)
 
 <hr>
 
-![Alt text](assets/image-15.png)
+![Alt text](../assets/image-15.png)
 
 <hr>
 
-![Alt text](assets/image-16.png)
+![Alt text](../assets/image-16.png)
 
 <hr>
 
-![Alt text](assets/image-17.png)
+![Alt text](../assets/image-17.png)
 
 <hr>
 
-![Alt text](assets/image-18.png)
+![Alt text](../assets/image-18.png)
 
 <hr>
 
@@ -198,11 +198,11 @@
 
 |Sign Up/Login            |Register Child              |Set Main Child            |
 |:-----------------------:|:--------------------------:|:------------------------:|
-|<img src="assets/1.gif"/>|&nbsp;<img src="assets/2.gif"/>&nbsp;&nbsp;   |&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/3.gif"/>&nbsp;&nbsp;|
+|<img src="../assets/1.gif"/>|&nbsp;<img src="../assets/2.gif"/>&nbsp;&nbsp;   |&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="../assets/3.gif"/>&nbsp;&nbsp;|
 
 |      Notification       |      Amount of Activity    |      Bird Eye View       |
 |:-----------------------:|:--------------------------:|:------------------------:|
-|![Alt text](assets/4.gif)|&nbsp;![Alt text](assets/5.gif)  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |&nbsp;![Alt text](assets/6.gif) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|
+|![Alt text](../assets/4.gif)|&nbsp;![Alt text](../assets/5.gif)  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |&nbsp;![Alt text](../assets/6.gif) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|
 
 </details>
 <details open>
@@ -219,9 +219,9 @@
 |||
 |:--------------------------------------:|:----------------------------------------:|
 |Understanding the daily life of my child|Minimization of personal information      |
-|![Alt text](assets/image-23.png)        |![Alt text](assets/image-24.png)          |
+|![Alt text](../assets/image-23.png)        |![Alt text](../assets/image-24.png)          |
 |Understanding the child                 |Trust between parents and childcare center|
-|![Alt text](assets/image-25.png)        |![Alt text](assets/image-26.png)          |
+|![Alt text](../assets/image-25.png)        |![Alt text](../assets/image-26.png)          |
 
 </div>
 
@@ -232,9 +232,9 @@
 |||
 |:------------------------------:|:------------------------------:|
 |Personal Identification         |Re-ID problem                   |
-|![Alt text](assets/image-27.png)|![Alt text](assets/image-28.png)|
+|![Alt text](../assets/image-27.png)|![Alt text](../assets/image-28.png)|
 |Automatic background recognition|Reinforcement Model             |
-|![Alt text](assets/image-29.png)|![Alt text](assets/image-30.png)|
+|![Alt text](../assets/image-29.png)|![Alt text](../assets/image-30.png)|
 
 </div>
 
@@ -245,7 +245,7 @@
 <div align=center>
 
 ### [은상] [K-디지털 챌린지 : NET 챌린지 캠프 시즌10]
-![Alt text](assets/image-31.png)
+![Alt text](../assets/image-31.png)
 
 </div>
 
