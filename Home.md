@@ -38,6 +38,7 @@
 </summary>
 
 ### [은상] [K-디지털 챌린지 : NET 챌린지 캠프 시즌10]
+![](https://github.com/sts07142/senior_project/assets/image-31.png)
 ![Alt text](https://github.com/sts07142/senior_project/assets/image-31.png)
 
 </details>
